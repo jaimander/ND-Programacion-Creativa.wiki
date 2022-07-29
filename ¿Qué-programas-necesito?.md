@@ -1,6 +1,6 @@
 ## Editor de código
 Windows y Mac: [**Visual Studio Code**](https://code.visualstudio.com/).<br/>
-**Utilidad**: Para poder programar en lenguaje **html** y **js** (y muchos más) y generar los archivos `.html` y `.js`.
+**Utilidad**: Para poder programar en lenguaje **html** y **js** (y muchos otros lenguajes de programación) y generar los archivos `.html` y `.js`.
 
 ## Términal
 * Windows: [**conEMU**](https://conemu.github.io/).
