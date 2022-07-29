@@ -9,7 +9,7 @@ Windows y Mac: [**Visual Studio Code**](https://code.visualstudio.com/).<br/>
 
 ## Navegador web
 Podemos usar cualquiera: **Mozilla Firefox, Google Chrome, Safari, Microsoft Edge**.<br/>
-**Utilidad**: Para ver el resultado funcionando.
+**Utilidad**: Para ver el resultado funcionando como si fuera una página web, similar a como se vería si lo publicarmos en la web.
 
 ## ¿No debo instalar p5.js?
 No. Debido a que **p5.js** es una librería de JavaScript que está almacenada en un archivo `.js`, basta con agregar un link al archivo `index.html` o incluirlo en la carpeta del proyecto, para poder usar sus funcionalidades.<br/>
