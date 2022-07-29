@@ -5,6 +5,7 @@ Windows y Mac: [**Visual Studio Code**](https://code.visualstudio.com/).<br/>
 ## Aplicación de línea de comandos
 * Windows: [**conEMU**](https://conemu.github.io/) (emulador de terminal).
 * Mac: Podemos usar la aplicación integrada llamada **Terminal**.<br/>
+
 **Utilidad**: Para poder correr el **sitio web en en el servidor local** y verlo en funcionamiento en el navegador web.
 
 ## Navegador web
