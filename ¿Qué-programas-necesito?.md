@@ -2,7 +2,7 @@
 Windows y Mac: [**Visual Studio Code**](https://code.visualstudio.com/).<br/>
 **Utilidad**: Para poder programar en lenguaje **html** y **js** (y muchos otros lenguajes de programación) y generar los archivos `.html` y `.js`.
 
-## Términal
+## Aplicación de línea de comandos
 * Windows: [**conEMU**](https://conemu.github.io/).
 * Mac: Podemos usar la aplicación integrada llamada **Terminal**.<br/>
 **Utilidad**: Para poder correr el **sitio web en en el servidor local** y verlo en funcionamiento en el navegador web.
