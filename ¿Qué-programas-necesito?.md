@@ -1,13 +1,16 @@
 ## Editor de código
 Windows y Mac: [**Visual Studio Code**](https://code.visualstudio.com/).<br/>
-**Utilidad**: Para poder escribir los programas en JavaScript.
+**Utilidad**: Para poder programar en **html** y **js** y generar los archivos `.html` y `.js`.
 
 ## Términal
 * Windows: [**conEMU**](https://conemu.github.io/).
-* Mac: Podemos usar la aplicación integrada llamada **Terminal**.
+* Mac: Podemos usar la aplicación integrada llamada **Terminal**.<br/>
+**Utilidad**: Para poder correr el **sitio web en en el servidor local** y verlo en funcionamiento en el navegador web.
 
 ## Navegador web
-Podemos usar cualquiera: **Mozilla Firefox, Google Chrome, Safari, Microsoft Edge**. 
+Podemos usar cualquiera: **Mozilla Firefox, Google Chrome, Safari, Microsoft Edge**.<br/>
+**Utilidad**: Para ver el resultado funcionando.
 
 ## ¿No debo instalar p5.js?
-No. Debido a que **p5.js** es una librería de JavaScript que está almacenada en un archivo `.js`, basta con agregar un link al archivo `index.html` o incluirlo en la carpeta del proyecto, para poder usar sus funcionalidades.
+No. Debido a que **p5.js** es una librería de JavaScript que está almacenada en un archivo `.js`, basta con agregar un link al archivo `index.html` o incluirlo en la carpeta del proyecto, para poder usar sus funcionalidades.<br/>
+**Utilidad**: Para poder obtener resultados creativos de una manera relativamente ágil y flexible, y para facilitar un entorno de experimentación con favorable para aprender a programar.
