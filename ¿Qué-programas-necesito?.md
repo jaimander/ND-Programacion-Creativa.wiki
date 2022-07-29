@@ -1,5 +1,6 @@
 ## Editor de código
 Windows y Mac: [**Visual Studio Code**](https://code.visualstudio.com/).<br/>
+
 **Utilidad**: Para poder programar en lenguaje **html** y **js** (y muchos otros lenguajes de programación) y generar los archivos `.html` y `.js`.
 
 ## Aplicación de línea de comandos
