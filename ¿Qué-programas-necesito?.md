@@ -6,4 +6,7 @@ Windows y Mac: [**Visual Studio Code**](https://code.visualstudio.com/).
 * Mac: Podemos usar la aplicación integrada llamada **Terminal**.
 
 ## Navegador web
-Podemos usar cualquiera: Mozilla Firefox, Google Chrome, Safari, Microsoft Edge.
+Podemos usar cualquiera: **Mozilla Firefox, Google Chrome, Safari, Microsoft Edge**. 
+
+
+
