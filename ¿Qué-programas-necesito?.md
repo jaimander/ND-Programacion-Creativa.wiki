@@ -1,5 +1,6 @@
 ## Editor de código
-Windows y Mac: [**Visual Studio Code**](https://code.visualstudio.com/).
+Windows y Mac: [**Visual Studio Code**](https://code.visualstudio.com/). </br>
+**Utilidad**: Para poder escribir los programas en JavaScript.
 
 ## Términal
 * Windows: [**conEMU**](https://conemu.github.io/).
