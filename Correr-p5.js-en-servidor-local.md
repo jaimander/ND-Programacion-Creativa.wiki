@@ -1,6 +1,6 @@
 
 
-## Pasos generales
+# Pasos generales para correr p5.js en servidor local
 A continuación se presentan los pasos necesarios para configurar un entorno de trabajo que nos permita desarrollar proyectos basados en la librería p5.js, y que servirá también para empezar a desarrollar cualquier proyecto web. 
 
 1. Descargar e instalar [**Visual Studio Code**](https://code.visualstudio.com/).<br/>_|editor de código|_
