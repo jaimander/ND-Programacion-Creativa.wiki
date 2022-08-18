@@ -1,5 +1,4 @@
 
-### Lista de comandos útiles
 | Programa | Comando Windows | Comando Mac | Función | 
 | --- | --- | --- | --- |
 | Navegador web | `Ctrl` + `Shift` + `R` | `Cmd⌘` + `Shift` + `R` | recargar página borrando caché |
