@@ -1,3 +1,7 @@
+* Editor de código
+* Aplicación de línea de comandos
+* Navegador web
+
 ## Editor de código
 Windows y Mac: [**Visual Studio Code**](https://code.visualstudio.com/).<br/>
 
