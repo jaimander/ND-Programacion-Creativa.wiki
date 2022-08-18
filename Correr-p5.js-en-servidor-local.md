@@ -5,7 +5,7 @@
 # Pasos generales para correr p5.js en servidor local
 A continuación se presentan los pasos necesarios para configurar un entorno de trabajo que nos permita desarrollar proyectos basados en la librería p5.js, y que servirá también para empezar a desarrollar cualquier proyecto web. Algunos de los pasos están descritos de una manera muy resumida en esta sección, por lo cual algunos de ellos se explican de una forma más detallada más abajo.
 
-En esta tabla se resumen todos los pasos.
+En esta tabla se resumen todos los pasos. Los pasos del 1 al 4 solo se realizan una vez, ya que tienen que ver con la configuración del computador. El 5 en adelante son pasos específicos para empezar un proyecto desde cero usando p5.js.
 
 | No. | Utilidad | Windows | Mac | 
 | --- | --- | --- | --- |
@@ -15,10 +15,12 @@ En esta tabla se resumen todos los pasos.
 | 4 opción A   | Instalar servidor local | `npm install -g node-static` (usando ConEMU) | `sudo npm install http-server g` (usando Terminal) |
 | 4 opción B   | Correr servidor "sin instalarlo" |   | `npx http-server` |
 
+
 1. Descargar e instalar [**Visual Studio Code**](https://code.visualstudio.com/).<br/>_|editor de código|_
 2. Para **Windows**, descargar e instalar [**conEMU**](https://conemu.github.io/).<br/>_|emulador de términal de código|_. Para **Mac**, no debes descargar nada en este paso, puedes usar la aplicación **Terminal**, que viene instalada. 
 3. Descargar e instalar [**Node.js**](https://nodejs.org/es/).<br/>_|entorno de ejecución para javascript|_. Esto incluye **npm** que es un _|gestor de paquetes de instalación de programas|_
 4. Instalar servidor local.<br/>_|necesario para correr una página desde el servidor local|_. Para **Windows**, instalar **node-static** usando conEMU, escribiendo en la línea de comando la instrucción `npm install -g node-static`. Asegúrate de iniciar conEMU como admin. Para **Mac**, usando Terminal escribir `sudo npm install http-server g` y luego ingresar el password del usuario administrador. Si en **Mac** no conoces el password este paso podrías saltarlo y correr el sitio web desde el servidor local de otra manera. Para esto revisa la explicación detallada más abajo en el apartado "Instalar servidor local (node-static para Windows y http-server para Mac)". Si quieres ver la explicación detallada de esta paso ve [aquí](https://github.com/jaimander/ND-Programacion-Creativa/wiki/Correr-p5.js-en-servidor-local#4-instalar-servidor-local-node-static-para-windows-y-http-server-para-mac).
+<hr>
 5. Crear una [carpeta] para el proyecto (ej. "playground"). 
 6. Crear un archivo `index.html` dentro de la carpeta "playground". <br/>_|en este archivo se llama la librería de p5.js_ (`<script src="https://cdn.jsdelivr.net/npm/p5@1.4.1/lib/p5.js"></script>`) _y el archivo_ `sketch.js` (`<script src="sketch.js"></script>`)_|_ Revisa este paso (6) y el paso 7 [aquí](https://github.com/jaimander/ND-Programacion-Creativa/wiki/Correr-p5.js-en-servidor-local#5-6-y-7-crear-mi-primer-proyecto-de-p5js-sin-usar-el-editor-web-de-p5js).
 7. Crear un archivo `sketch.js` dentro de la carpeta "playground". <br/> _|este archivo va a contener el código que determina qué es lo que se va a mostrar en la página (formas, textos, interacción, etc.).|_
