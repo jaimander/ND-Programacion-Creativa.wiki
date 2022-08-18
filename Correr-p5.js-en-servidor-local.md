@@ -5,6 +5,16 @@
 # Pasos generales para correr p5.js en servidor local
 A continuación se presentan los pasos necesarios para configurar un entorno de trabajo que nos permita desarrollar proyectos basados en la librería p5.js, y que servirá también para empezar a desarrollar cualquier proyecto web. Algunos de los pasos están descritos de una manera muy resumida en esta sección, por lo cual algunos de ellos se explican de una forma más detallada más abajo.
 
+En esta tabla se resumen todos los pasos.
+
+| No. | Utilidad | Windows | Mac | 
+| --- | --- | --- | --- |
+| 1 | Descargar e instalar el editor de código | Visual Studio Code | Visual Studio Code |
+| 2 | Descargar e instalar la aplicación de línea de comandos | si (ConEMU) | no |
+| 3 | Descargar e instalar Node.js | si | si |
+| 4 opción A | Instalar servidor local | `npm install -g node-static` (usando ConEMU) | `sudo npm install http-server g` (usando Terminal) |
+| 4 opción B | Correr servidor "sin instalarlo" |   | `npx http-server` |
+
 1. Descargar e instalar [**Visual Studio Code**](https://code.visualstudio.com/).<br/>_|editor de código|_
 2. Para **Windows**, descargar e instalar [**conEMU**](https://conemu.github.io/).<br/>_|emulador de términal de código|_. Para **Mac**, no debes descargar nada en este paso, puedes usar la aplicación **Terminal**, que viene instalada. 
 3. Descargar e instalar [**Node.js**](https://nodejs.org/es/).<br/>_|entorno de ejecución para javascript|_. Esto incluye **npm** que es un _|gestor de paquetes de instalación de programas|_
