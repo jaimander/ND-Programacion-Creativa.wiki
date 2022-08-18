@@ -1,5 +1,3 @@
-## Subir a la web un proyecto de p5.js como repositorio usando GitHub
-
 1. Abrir cuenta en [**GitHub**](https://github.com/) _|plataforma web para alojar achivos de código (repositorios) y colaborar|_
 2. Crear repositorio en **GitHub**
 3. Descargar e Instalar [**GitHub Desktop**](https://desktop.github.com/) _|versión de escritorio que facilita la gestión de versiones de los repositorios|_
