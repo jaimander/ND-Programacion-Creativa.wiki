@@ -93,4 +93,4 @@ Por ahora no entraré en detalle sobre qué es lo que está sucediendo en este c
 
 En apariencia es exactamente lo mismo. El cambio más evidente lo podrás notar en la dirección de la página. Es posible que para algunos codigos que integren distintas funcionalidades la única manera de que se ejecuten correctamente sea a través del servidos local.
 
-**Nota:** Si quieres subir el proyecto a la web puedes ver esta guía (https://github.com/jaimander/ND-Programacion-Creativa/wiki/p5.js-en-servidor-local-y-ponerlo-en-l%C3%ADnea-usando-GitHub#b-ponerlo-en-l%C3%ADnea-como-repositorio-usando-github) Ponerlo en línea usando [GitHub](https://github.com/)
+**Nota:** Si quieres subir el proyecto a la web puedes ver [esta otra guía](https://github.com/jaimander/ND-Programacion-Creativa/wiki/p5.js-en-servidor-local-y-ponerlo-en-l%C3%ADnea-usando-GitHub#b-ponerlo-en-l%C3%ADnea-como-repositorio-usando-github) Ponerlo en línea usando [GitHub](https://github.com/)
