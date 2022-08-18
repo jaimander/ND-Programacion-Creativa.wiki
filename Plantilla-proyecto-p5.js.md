@@ -6,6 +6,7 @@ En [este link](https://github.com/jaimander/plantilla-proyecto-p5js) puedes enco
 Para descargarla haz clic en el botón verde que dice **"Code"** y luego en **"Download ZIP"**. 
 
 ![Instrucción 1](https://github.com/jaimander/ND-Programacion-Creativa/blob/main/docs/descargar-plantilla-1.png)
+<br/>
 ![Instrucción 2](https://github.com/jaimander/ND-Programacion-Creativa/blob/main/docs/descargar-plantilla-2.png)
 
 
