@@ -9,11 +9,11 @@ En esta tabla se resumen todos los pasos.
 
 | No. | Utilidad | Windows | Mac | 
 | --- | --- | --- | --- |
-| 1     | Descargar e instalar el editor de código | Visual Studio Code | Visual Studio Code |
-| 2     | Descargar e instalar la aplicación de línea de comandos | si (ConEMU) | no |
-| 3     | Descargar e instalar Node.js | si | si |
-| 4 opción A | Instalar servidor local | `npm install -g node-static` (usando ConEMU) | `sudo npm install http-server g` (usando Terminal) |
-| 4 opción B | Correr servidor "sin instalarlo" |   | `npx http-server` |
+| 1       | Descargar e instalar el editor de código | Visual Studio Code | Visual Studio Code |
+| 2       | Descargar e instalar la aplicación de línea de comandos | si (ConEMU) | no |
+| 3       | Descargar e instalar Node.js | si | si |
+| 4 opción A   | Instalar servidor local | `npm install -g node-static` (usando ConEMU) | `sudo npm install http-server g` (usando Terminal) |
+| 4 opción B   | Correr servidor "sin instalarlo" |   | `npx http-server` |
 
 1. Descargar e instalar [**Visual Studio Code**](https://code.visualstudio.com/).<br/>_|editor de código|_
 2. Para **Windows**, descargar e instalar [**conEMU**](https://conemu.github.io/).<br/>_|emulador de términal de código|_. Para **Mac**, no debes descargar nada en este paso, puedes usar la aplicación **Terminal**, que viene instalada. 
