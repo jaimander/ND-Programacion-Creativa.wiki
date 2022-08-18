@@ -1,6 +1,6 @@
 ## Contenido de este documento
 * Pasos generales para correr p5.js en servidor local
-* Explicación detallada de algunos de los pasos mencionados 
+* Explicación detallada de algunos de los pasos 
 
 # Pasos generales para correr p5.js en servidor local
 A continuación se presentan los pasos necesarios para configurar un entorno de trabajo que nos permita desarrollar proyectos basados en la librería p5.js, y que servirá también para empezar a desarrollar cualquier proyecto web. Algunos de los pasos están descritos de una manera muy resumida en esta sección, por lo cual algunos de ellos se explican de una forma más detallada más abajo.
