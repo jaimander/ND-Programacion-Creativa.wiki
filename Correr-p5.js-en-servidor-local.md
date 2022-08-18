@@ -29,7 +29,7 @@ Los pasos descritos a continuación no se realizan necesariamente en el orden en
 3. Debe aparecer el número de la versión de Node instalada (ej. '`v18.6.0`').
 
 ### (5) Crear una carpeta para el proyecto
-1. Esta carpeta se puede crear en cualquier ubicación del equipo. Te invito a nombrar esa carpeta como "playground", ya que será nuestro espacio para experimentar con un espiritu de juego, como cuando un niño juega con barro sin preocuparse si se ensucia o no. 
+1. Esta carpeta se puede crear en cualquier ubicación del equipo. Esa carpeta puede llamarse de cualquier manera. Te invito a nombrar esa carpeta como "playground", ya que será nuestro espacio para experimentar con un espiritu de juego, como cuando un niño juega con barro sin preocuparse si se ensucia o no. 
 2. Si sigues la sugerencia anterior, la dirección de la carpeta será similar a `C:\Users\Usuario\Documents\playground`
 
 ### (5, 6 y 7) Crear mi primer proyecto de p5.js sin usar el [editor web de p5.js](https://editor.p5js.org/)
