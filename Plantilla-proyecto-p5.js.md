@@ -7,6 +7,7 @@ Para descargarla haz clic en el botón verde que dice **"Code"** y luego en **"D
 
 ![Instrucción 1](https://github.com/jaimander/ND-Programacion-Creativa/blob/main/docs/descargar-plantilla-1.png)
 <br><br>
+<br><br>
 ![Instrucción 2](https://github.com/jaimander/ND-Programacion-Creativa/blob/main/docs/descargar-plantilla-2.png)
 
 
