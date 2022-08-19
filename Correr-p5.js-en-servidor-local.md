@@ -7,7 +7,7 @@ A continuación se presentan los pasos necesarios para configurar un entorno de 
 
 En esta tabla se resumen todos los pasos. **Los pasos del 1 al 4 solo se realizan una vez**, ya que tienen que ver con la configuración del computador. **Desde el paso 5 en adelante, son pasos que se realizan cada vez que empezamos un proyecto desde cero** usando p5.js y lo queremos visualizar en el navegador web.
 
-**Pasos que se realizan una sola vez** 
+### Pasos que se realizan una sola vez 
 
 | No. | Propósito | Windows | Mac | 
 | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ En esta tabla se resumen todos los pasos. **Los pasos del 1 al 4 solo se realiza
 | 4 opción A   | Instalar servidor local | `npm install -g node-static` (usando ConEMU) | `sudo npm install http-server g` (usando Terminal) |
 | 4 opción B   | Correr servidor "sin instalarlo" |   | `npx http-server` |
 
-**Pasos que se realizan en cada proyecto** 
+### Pasos que se realizan en cada proyecto 
 | No. | Propósito | Windows | Mac | 
 | --- | --- | --- | --- |
 | 5, 6 y 7  | Crear una carpeta que contenga todos los archivos del proyecto (sitio web) | `index.html` y `sketch.js`  | `index.html` y `sketch.js` |
