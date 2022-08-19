@@ -1,4 +1,4 @@
-# Contenido de esta página
+## Contenido de esta página
 * Pasos generales para correr p5.js en servidor local
 * Explicación detallada de algunos de los pasos 
 
