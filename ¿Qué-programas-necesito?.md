@@ -27,7 +27,7 @@ Podemos usar cualquiera: **Mozilla Firefox, Google Chrome, Safari, Microsoft Edg
 ![](https://github.com/jaimander/ND-Programacion-Creativa/blob/main/docs/NavegadorWeb.png)
 
 ## ¿No debo instalar p5.js?
-No. Debido a que **p5.js** es una librería de JavaScript que está almacenada en un archivo `.js`, basta con agregar un link al archivo `index.html` o incluirlo en la carpeta del proyecto, para poder usar sus funcionalidades.<br/>
+No. Debido a que [**p5.js**](https://p5js.org/) es una librería de JavaScript que está almacenada en un archivo `.js`, basta con agregar un link al archivo `index.html` o incluirlo en la carpeta del proyecto, para poder usar sus funcionalidades.<br/>
 
 **Utilidad**: Para poder obtener resultados creativos de una manera relativamente ágil y flexible, y para facilitar un entorno de experimentación favorable para aprender a programar.
 <br><br>
